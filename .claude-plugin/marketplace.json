@@ -1,0 +1,12 @@
+{
+  "name": "essentras-plugins",
+  "description": "Essentras plugins for Claude: SEO, AI visibility and press placements.",
+  "owner": { "name": "Essentras", "url": "https://essentras.com" },
+  "plugins": [
+    {
+      "name": "essentras-seo",
+      "source": "./",
+      "description": "Check domain authority, AI visibility and cited sources, get keyword ideas, and price press and backlink placements."
+    }
+  ]
+}

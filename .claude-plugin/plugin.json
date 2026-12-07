@@ -1,0 +1,19 @@
+{
+  "name": "essentras-seo",
+  "displayName": "Essentras SEO",
+  "version": "1.0.0",
+  "description": "SEO and AI visibility tools for Claude: check domain authority and backlinks, see whether ChatGPT and other AI models name a brand, find the sources AI answers cite, get keyword ideas, and price press and backlink placements.",
+  "author": {
+    "name": "Essentras",
+    "url": "https://essentras.com"
+  },
+  "homepage": "https://essentras.com/agents",
+  "repository": "https://github.com/essentras-git/essentras-claude-plugin",
+  "license": "MIT",
+  "keywords": ["seo", "ai-visibility", "geo", "domain-authority", "backlinks", "press", "link-building", "keyword-research"],
+  "icon": "./icon.png",
+  "documentationUrl": "https://essentras.com/agents",
+  "supportUrl": "https://essentras.com/contact",
+  "privacyPolicyUrl": "https://essentras.com/legal/privacy",
+  "termsOfServiceUrl": "https://essentras.com/legal/terms"
+}
